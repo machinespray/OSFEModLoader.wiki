@@ -15,8 +15,7 @@ or
 # What does this Mod Loader do?
 This Mod Loader allows for multiple One Step From Eden mods to be loaded simultaneously without much hassle or manual file manipulation. In order to achieve this, the Mod Loader reads smaller files from a more accessible directory then parses and manipulates data to combine relevant files before placing that data in the DataFiles folder.
 
-# How do I use the Mod Loader?
+## How do I use the Mod Loader?
 TODO
 
-# How can I make a mod?
-TODO
+## [How can I make a mod?](https://github.com/machinespray/OSFEModLoader/wiki/Mod-Making)
