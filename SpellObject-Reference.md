@@ -1,4 +1,4 @@
-Lua reference for SpellObjects.
+Lua reference for SpellObjects(incomplete).
 <table>
 <tr>
 <th>Type</th>
