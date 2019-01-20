@@ -80,4 +80,9 @@ Lua reference for SpellObjects(incomplete).
 <td>channel</td>
 <td>Determines if spell casts are cancelled on movement</td>
 </tr>
+<tr>
+<td><a href="https://github.com/machinespray/OSFEModLoader/wiki/DamageTypes">DamageType</a></td>
+<td>damageType</td>
+<td>enum that represents properties of a spell's damage</td>
+</tr>
 </table>
