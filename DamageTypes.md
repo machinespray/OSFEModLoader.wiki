@@ -1,4 +1,3 @@
-# Damage Types
 Normal
 
 Zero
