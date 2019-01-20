@@ -50,4 +50,34 @@ Lua reference for SpellObjects(incomplete).
 <td>warningSound</td>
 <td></td>
 </tr>
+<tr>
+<td>bool</td>
+<td>hitAllies</td>
+<td>Allies currently unimplemented?</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>hitEnemies</td>
+<td>Determines if spell hits enemies(relative to caster)</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>hitSelf</td>
+<td>Determines if spell hits caster</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>hitStructures</td>
+<td>Determines if spell hits structures</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>anchor</td>
+<td>Determines if spell prevents caster from moving for cast duration</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>channel</td>
+<td>Determines if spell casts are cancelled on movement</td>
+</tr>
 </table>
